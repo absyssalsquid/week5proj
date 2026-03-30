@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Bokor&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Germania+One&display=swap');
+
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --serif: Georgia, "Times New Roman", Times, serif;
+  --heading: "Grenze", system-ui, serif;
+  --button: "Germania One", system-ui, serif;
+
+  font-family: var(--serif);
+  font-size: 14px;
+  letter-spacing: 0.18px;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width:600px) {
+    font-size: 12px;
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  align-items: center;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  line-height: 0.95;
+  @media (max-width: 600px) {
+    font-size: 36px;
+  }
+}
+h2 {
+  font-size: 24px;
+  color: #797666;
+  @media (max-width: 600px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+button {
+  color: rgba(255, 255, 255, 0.856);
+  background-color: rgb(228, 159, 68);
+  border: none;
+  border-radius: 5px;
+  font-family: var(--button);
+  cursor: pointer;
+}
+
